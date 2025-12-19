@@ -1,0 +1,79 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+@layer base {
+  html, body, #app {
+    height: 100%;
+    min-height: 100vh; 
+    margin: 0;
+    overflow-x: hidden;
+    overflow-y: auto;
+  }
+}
+
+
+.btn {
+  @apply rounded-xl text-white bg-[#] py-2.5 font-medium hover:bg-[#367AFF]/80 focus:outline-none focus:ring-2 focus:ring-[#367AFF] px-4;
+}
+
+.primary-color {
+  @apply text-[#367AFF];
+}
+
+.text-primary-color {
+  @apply text-[#232323];
+}
+
+.text-secondary-color {
+  @apply text-[#9A9A9A];
+}
+
+.bg-primary-color {
+  @apply bg-[#367AFF];
+}
+
+
+
+.glass { 
+  background: #ffffff; 
+  border: 1px solid rgba(15,23,42,.08); 
+  border-radius: 1rem; 
+  box-shadow: 0 1px 3px rgba(0,0,0,.05), 0 10px 30px rgba(0,0,0,.04); 
+  transition: all 0.2s ease-in-out;
+}
+
+.glass:hover {
+  box-shadow: 0 4px 6px rgba(0,0,0,.05), 0 20px 40px rgba(0,0,0,.06);
+  transform: translateY(-1px);
+}
+
+.chip { 
+  padding: 2px 8px; 
+  border-radius: 9999px; 
+  font-size: 12px; 
+  border: 1px solid rgba(15,23,42,.1); 
+  transition: all 0.2s ease-in-out;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f5f9;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}

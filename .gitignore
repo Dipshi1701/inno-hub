@@ -1,0 +1,51 @@
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+*.swp
+*.swo
+
+# Node / Vite
+node_modules/
+.vite/
+dist/
+coverage/
+npm-debug.log*
+pnpm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Build artifacts
+public/build/
+*.local
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+env/
+ENV/
+
+# PHP / Composer
+vendor/
+
+# Environment & credentials
+.env
+.env.*
+!.env.example
+*.pem
+
+# IDE / Editor
+.idea/
+.vscode/
+*.code-workspace
+
+# OS metadata
+ehthumbs.db
+Icon?
+
